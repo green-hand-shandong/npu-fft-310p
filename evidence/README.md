@@ -6,6 +6,8 @@
 
 ## Worker log
 
+Raw server log excerpt: [`mel_log_raw.txt`](./mel_log_raw.txt)
+
 ```
 [310P-PATCH-APPLIED] talker/codepredictor/builder swaps installed
 [FFT-OPS-MEL] NPU mel via npu_fft (310P builder override)

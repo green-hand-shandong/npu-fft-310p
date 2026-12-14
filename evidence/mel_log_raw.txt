@@ -1,0 +1,7 @@
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=739255)[0;0m [310P-PATCH-APPLIED] talker/codepredictor/builder swaps installed
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=739255)[0;0m [32mINFO[0m [90m12-14 07:55:35[0m [90m[model_runner_v1.py:4397][0m Starting to load model /workspace/qwen3-tts-model...
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=739255)[0;0m [32mINFO[0m [90m12-14 07:56:18[0m [90m[model_runner_v1.py:4571][0m Model runner load_model total time: 42.83 seconds
+[0;36m(StageEngineCoreProc_stage1_replica0 pid=739693)[0;0m [32mINFO[0m [90m12-14 07:57:07[0m [90m[model_runner_v1.py:4397][0m Starting to load model /workspace/qwen3-tts-model...
+[0;36m(StageEngineCoreProc_stage1_replica0 pid=739693)[0;0m [32mINFO[0m [90m12-14 07:57:15[0m [90m[model_runner_v1.py:4571][0m Model runner load_model total time: 8.90 seconds
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=739255)[0;0m [FFT-OPS-MEL] NPU mel via npu_fft (310P builder override)
+[0;36m(APIServer pid=739180)[0;0m INFO 12-14 08:00:44 [serving_speech.py:2659] [SpeechE2E] request_id=speech-8681e669a9e4796d stream=false status=ok total_ms=21344.68 response_bytes=245804

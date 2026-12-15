@@ -20,3 +20,13 @@ Raw server log excerpt: [`mel_log_raw.txt`](./mel_log_raw.txt)
 - Reference: 10 s Chinese speech (`reference_original.wav`, md5 `1e1f5248259ec29d65681333a7c963d8`)
 - Input text: 你好，这是昇腾三一零P上的Qwen3语音合成服务测试。
 - Output: `qwen3_tts_base_310p_57032604.wav` — 24 kHz mono 16-bit, 5.12 s, md5 `094c8daa8e22d5e6a8b541f9c3cb9615`
+
+## Public-reference run (head 6e85531a, v0.30 base)
+
+Same image/stack; reference = sherpa-onnx public test audio (Apache-2.0), 30–40 s segment, 10 s slice
+(`reference_public_zh_10s.wav`, md5 `ffd746ecc13e54c4e245ed53efbbfde0`).
+
+- Output: `qwen3_tts_public_ref.wav` — 24 kHz mono 16-bit
+- Trace: `trace_public_ref.txt`
+- Input text: 你好，这是昇腾三一零P上的Qwen3语音合成服务测试，使用公开参考音频。
+

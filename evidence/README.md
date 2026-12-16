@@ -30,3 +30,10 @@ Same image/stack; reference = sherpa-onnx public test audio (Apache-2.0), 30–4
 - Trace: `trace_public_ref.txt`
 - Input text: 你好，这是昇腾三一零P上的Qwen3语音合成服务测试，使用公开参考音频。
 
+## Long-utterance run (head 57032604, v0.30 base)
+
+- Input text: 深度学习已经彻底改变了语音合成的质量。...（186 字符，见 PR #11134 comment）
+- Output: `qwen3_tts_long_utterance_60s.wav` — 24 kHz mono 16-bit, **34.6 s**, md5 `8cac3bb0...`
+- e2el 43.2 s → `audio_rtf = 1.25`（310P3 单芯片, eager, fp16）
+- Output completeness: 末帧完整（无截断）；md5 与 trace 同 commit 可追溯
+

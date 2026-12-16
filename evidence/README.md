@@ -54,3 +54,12 @@ Same image/stack; reference = sherpa-onnx public test audio (Apache-2.0), 30–4
   the version this PR's code was developed and verified against. A 0.35 E2E requires a host
   with a matching driver; we can provide the exact reproduce.sh and manifest for whoever runs
   that hardware.
+
+## Receipt on current head (9e0b754f / fft_ops with constant caching, v0.30 base)
+
+- Cold-start Base voice-clone, public reference wav (`reference_public_zh_10s.wav`), seed=42
+- Output: `qwen3_tts_receipt_head9e0b754f.wav` — 24 kHz mono 16-bit, **7.12 s**, md5 `47833e7a...`
+- Worker trace: `trace_receipt_head9e0b754f.txt` — `[FFT-OPS-MEL] NPU mel via npu_fft` confirmed
+- fft_ops includes the lru_cache'd constants (bit-reverse/twiddles/hann) from `c706d20b`
+- status=ok, no NaN/clipping; run date 2026-12-16
+

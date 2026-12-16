@@ -1,0 +1,2 @@
+[0;36m(StageEngineCoreProc_stage0_replica0 pid=1859)[0;0m [FFT-OPS-MEL] NPU mel via npu_fft (310P builder override)
+[0;36m(APIServer pid=15)[0;0m INFO 12-16 06:14:09 [serving_speech.py:2659] [SpeechE2E] request_id=speech-91377b07aa4a6c3d stream=false status=ok total_ms=25339.26 response_bytes=341804

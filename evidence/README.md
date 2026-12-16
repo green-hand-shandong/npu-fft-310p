@@ -37,3 +37,20 @@ Same image/stack; reference = sherpa-onnx public test audio (Apache-2.0), 30–4
 - e2el 43.2 s → `audio_rtf = 1.25`（310P3 单芯片, eager, fp16）
 - Output completeness: 末帧完整（无截断）；md5 与 trace 同 commit 可追溯
 
+
+## 0.35 nightly compatibility status (2026-12-14 attempted)
+
+- Image: `quay.io/ascend/vllm-omni:nightly-310p` (vllm-omni 0.35.0rc2.dev69, vllm 0.35.0, vllm-ascend 0.30.0.post2.dev232, **CANN 9.3.0.P253**)
+- Result: **cannot run on this host** — torch.npu.is_available() returns False inside the
+  container ("Can't get ascend_hal device count"). The nightly's CANN 9.3.0.P253 user-space
+  requires a newer host driver than the installed 25.5.1 (ascendhal 7.35.23); the host is a
+  shared production machine and the driver cannot be upgraded here.
+- Additional 0.35 blockers found and documented for the upstream tracker:
+  - Omni platform dispatch resolves to `UnspecifiedOmniPlatform` for the AR worker unless the
+    NPU plugin detection runs before the first access
+  - `vllm_ascend.sample.sampler` module moved to `worker/v2/sample/` (import shim needed)
+  - `torchcodec` is a new required dependency in 0.35
+- Evidence therefore stays on the 0.30 pinned stack (the recipe's documented target), which is
+  the version this PR's code was developed and verified against. A 0.35 E2E requires a host
+  with a matching driver; we can provide the exact reproduce.sh and manifest for whoever runs
+  that hardware.
